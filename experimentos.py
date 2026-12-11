@@ -89,7 +89,7 @@ def main():
     writer.writeheader()
     writer.writerows(allRows)
 
-  print('\n| Cenario | Ordem | Rodadas divergentes | Posicoes fora de ordem | Resultados diferentes | Atraso ate aplicar (ms) | Pacotes por comando | Duracao da rodada (s) |')
+  print('\n| Cenario | Ordem | Rodadas divergentes | Posicoes fora de ordem | Resultados diferentes | Tempo ate aplicar (ms) | Pacotes por comando | Duracao da rodada (s) |')
   print('|---|---|---|---|---|---|---|---|')
   print('\n'.join(summary))
 

@@ -1,0 +1,126 @@
+# 18:00:04
+Querying 6 peers for account A
+Peer 0 (127.0.0.1:5681) => {'A': 267}
+Peer 1 (127.0.0.1:5682) => {'A': 477}
+Peer 2 (127.0.0.1:5686) => {'A': 688}
+Peer 3 (127.0.0.1:5685) => {'A': 421}
+Peer 4 (127.0.0.1:5683) => {'A': 1000}
+Peer 5 (127.0.0.1:5684) => {'A': 718}
+Peers gave DIFFERENT answers (the replicas diverged).
+# 18:00:06
+Querying 6 peers for account A
+Peer 0 (127.0.0.1:5681) => {'A': 125}
+Peer 1 (127.0.0.1:5682) => {'A': 412}
+Peer 2 (127.0.0.1:5686) => {'A': 90}
+Peer 3 (127.0.0.1:5685) => {'A': 986}
+Peer 4 (127.0.0.1:5683) => {'A': 858}
+Peer 5 (127.0.0.1:5684) => {'A': 88}
+Peers gave DIFFERENT answers (the replicas diverged).
+# 18:00:09
+Querying 6 peers for account A
+Peer 0 (127.0.0.1:5681) => {'A': 4114}
+Peer 1 (127.0.0.1:5682) => {'A': 3322}
+Peer 2 (127.0.0.1:5686) => {'A': 4312}
+Peer 3 (127.0.0.1:5685) => {'A': 4163}
+Peer 4 (127.0.0.1:5683) => {'A': 3915}
+Peer 5 (127.0.0.1:5684) => {'A': 4312}
+Peers gave DIFFERENT answers (the replicas diverged).
+# 18:00:11
+Querying 6 peers for account A
+Peer 0 (127.0.0.1:5681) => {'A': 8620}
+Peer 1 (127.0.0.1:5682) => {'A': 7951}
+Peer 2 (127.0.0.1:5686) => {'A': 6138}
+Peer 3 (127.0.0.1:5685) => {'A': 7876}
+Peer 4 (127.0.0.1:5683) => {'A': 7951}
+Peer 5 (127.0.0.1:5684) => {'A': 8547}
+Peers gave DIFFERENT answers (the replicas diverged).
+# 18:00:13
+Querying 6 peers for account A
+Peer 0 (127.0.0.1:5681) => {'A': 27717}
+Peer 1 (127.0.0.1:5682) => {'A': 11513}
+Peer 2 (127.0.0.1:5686) => {'A': 25368}
+Peer 3 (127.0.0.1:5685) => {'A': 26275}
+Peer 4 (127.0.0.1:5683) => {'A': 21605}
+Peer 5 (127.0.0.1:5684) => {'A': 32620}
+Peers gave DIFFERENT answers (the replicas diverged).
+# 18:00:15
+Querying 6 peers for account A
+Peer 0 (127.0.0.1:5681) => {'A': 49559}
+Peer 1 (127.0.0.1:5682) => {'A': 44415}
+Peer 2 (127.0.0.1:5686) => {'A': 56400}
+Peer 3 (127.0.0.1:5685) => {'A': 48758}
+Peer 4 (127.0.0.1:5683) => {'A': 44377}
+Peer 5 (127.0.0.1:5684) => {'A': 55204}
+Peers gave DIFFERENT answers (the replicas diverged).
+# 18:00:17
+Querying 6 peers for account A
+Peer 0 (127.0.0.1:5681) => {'A': 171484}
+Peer 1 (127.0.0.1:5682) => {'A': 175990}
+Peer 2 (127.0.0.1:5686) => {'A': 197278}
+Peer 3 (127.0.0.1:5685) => {'A': 197278}
+Peer 4 (127.0.0.1:5683) => {'A': 209806}
+Peer 5 (127.0.0.1:5684) => {'A': 190597}
+Peers gave DIFFERENT answers (the replicas diverged).
+# 18:00:19
+Querying 6 peers for account A
+Peer 0 (127.0.0.1:5681) => {'A': 363261}
+Peer 1 (127.0.0.1:5682) => {'A': 510364}
+Peer 2 (127.0.0.1:5686) => {'A': 379189}
+Peer 3 (127.0.0.1:5685) => {'A': 510824}
+Peer 4 (127.0.0.1:5683) => {'A': 362816}
+Peer 5 (127.0.0.1:5684) => {'A': 320231}
+Peers gave DIFFERENT answers (the replicas diverged).
+# 18:00:22
+Querying 6 peers for account A
+Peer 0 (127.0.0.1:5681) => {'A': 1017465}
+Peer 1 (127.0.0.1:5682) => {'A': 931980}
+Peer 2 (127.0.0.1:5686) => {'A': 1279595}
+Peer 3 (127.0.0.1:5685) => {'A': 1017257}
+Peer 4 (127.0.0.1:5683) => {'A': 1175702}
+Peer 5 (127.0.0.1:5684) => {'A': 1016991}
+Peers gave DIFFERENT answers (the replicas diverged).
+# 18:00:24
+Querying 6 peers for account A
+Peer 0 (127.0.0.1:5681) => {'A': 3757591}
+Peer 1 (127.0.0.1:5682) => {'A': 3758007}
+Peer 2 (127.0.0.1:5686) => {'A': 3757909}
+Peer 3 (127.0.0.1:5685) => {'A': 3480870}
+Peer 4 (127.0.0.1:5683) => {'A': 2755405}
+Peer 5 (127.0.0.1:5684) => {'A': 2755396}
+Peers gave DIFFERENT answers (the replicas diverged).
+# 18:00:26
+Querying 6 peers for account A
+Peer 0 (127.0.0.1:5681) => {'A': 8762576}
+Peer 1 (127.0.0.1:5682) => {'A': 9376379}
+Peer 2 (127.0.0.1:5686) => {'A': 8028296}
+Peer 3 (127.0.0.1:5685) => {'A': 8028426}
+Peer 4 (127.0.0.1:5683) => {'A': 9375534}
+Peer 5 (127.0.0.1:5684) => {'A': 2755396}
+Peers gave DIFFERENT answers (the replicas diverged).
+# 18:00:28
+Querying 6 peers for account A
+Peer 0 (127.0.0.1:5681) => {'A': 17065236}
+Peer 1 (127.0.0.1:5682) => {'A': 13402764}
+Peer 2 (127.0.0.1:5686) => {'A': 21139456}
+Peer 3 (127.0.0.1:5685) => {'A': 15801782}
+Peer 4 (127.0.0.1:5683) => {'A': 15801303}
+Peer 5 (127.0.0.1:5684) => {'A': 21139770}
+Peers gave DIFFERENT answers (the replicas diverged).
+# 18:00:30
+Querying 6 peers for account A
+Peer 0 (127.0.0.1:5681) => {'A': 34521690}
+Peer 1 (127.0.0.1:5682) => {'A': 39549618}
+Peer 2 (127.0.0.1:5686) => {'A': 50807438}
+Peer 3 (127.0.0.1:5685) => {'A': 38029461}
+Peer 4 (127.0.0.1:5683) => {'A': 35211855}
+Peer 5 (127.0.0.1:5684) => {'A': 50806592}
+Peers gave DIFFERENT answers (the replicas diverged).
+# 18:00:32
+Querying 6 peers for account A
+Peer 0 (127.0.0.1:5681) => {'A': 86483559}
+Peer 1 (127.0.0.1:5682) => {'A': 80826517}
+Peer 2 (127.0.0.1:5686) => {'A': 80826354}
+Peer 3 (127.0.0.1:5685) => {'A': 86483568}
+Peer 4 (127.0.0.1:5683) => {'A': 80826354}
+Peer 5 (127.0.0.1:5684) => {'A': 86483713}
+Peers gave DIFFERENT answers (the replicas diverged).
