@@ -1,0 +1,128 @@
+ORDERING: fifo
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('54.91.39.177', 6789, 5679), ('34.227.111.55', 6789, 5679), ('52.91.3.30', 6789, 5679), ('44.248.249.116', 6789, 5679), ('44.250.239.9', 6789, 5679), ('44.250.38.123', 6789, 5679)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Now, wait for the message logs from the communicating peers...
+Received report from peer 1
+Received report from peer 2
+Received report from peer 0
+Received report from peer 5
+Received report from peer 4
+Received report from peer 3
+Found 120 unordered message rounds
+Log 0: 120 messages, 0 missing, 0 FIFO violations
+Log 1: 120 messages, 0 missing, 0 FIFO violations
+Log 2: 120 messages, 0 missing, 0 FIFO violations
+Log 3: 120 messages, 0 missing, 0 FIFO violations
+Log 4: 120 messages, 0 missing, 0 FIFO violations
+Log 5: 120 messages, 0 missing, 0 FIFO violations
+Total: 0 missing messages and 0 FIFO violations
+Operations with different results between replicas: 11 of 120
+Example: ('TRANSFER', 'A', 'B', 405) from process 0 (message 10)
+  peer 0: ok
+  peer 1: ok
+  peer 2: ok
+  peer 3: ok
+  peer 4: saldo insuficiente
+  peer 5: ok
+Final state of each replica:
+  peer 0: {'A': 302, 'B': 4904, 'C': 6296}
+  peer 1: {'A': 178, 'B': 5335, 'C': 5064}
+  peer 2: {'A': 201, 'B': 5258, 'C': 6335}
+  peer 3: {'A': 298, 'B': 5314, 'C': 4471}
+  peer 4: {'A': 265, 'B': 5014, 'C': 5485}
+  peer 5: {'A': 78, 'B': 5168, 'C': 5370}
+Account A: DIVERGED, balances by peer [302, 178, 201, 298, 265, 78]
+Account B: DIVERGED, balances by peer [4904, 5335, 5258, 5314, 5014, 5168]
+Account C: DIVERGED, balances by peer [6296, 5064, 6335, 4471, 5485, 5370]
+Replicas DIVERGED: 3 of 3 accounts differ between replicas
+Measures: ordering=fifo round_seconds=1.41 delay_ms=119.2 packets=1505 packets_per_command=12.5 retransmissions=0
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('54.91.39.177', 6789, 5679), ('34.227.111.55', 6789, 5679), ('52.91.3.30', 6789, 5679), ('44.248.249.116', 6789, 5679), ('44.250.239.9', 6789, 5679), ('44.250.38.123', 6789, 5679)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Now, wait for the message logs from the communicating peers...
+Received report from peer 1
+Received report from peer 0
+Received report from peer 2
+Received report from peer 4
+Received report from peer 5
+Received report from peer 3
+Found 120 unordered message rounds
+Log 0: 120 messages, 0 missing, 0 FIFO violations
+Log 1: 120 messages, 0 missing, 0 FIFO violations
+Log 2: 120 messages, 0 missing, 0 FIFO violations
+Log 3: 120 messages, 0 missing, 0 FIFO violations
+Log 4: 120 messages, 0 missing, 0 FIFO violations
+Log 5: 120 messages, 0 missing, 0 FIFO violations
+Total: 0 missing messages and 0 FIFO violations
+Operations with different results between replicas: 0 of 120
+Final state of each replica:
+  peer 0: {'A': 1885, 'B': 4952, 'C': 5050}
+  peer 1: {'A': 2022, 'B': 5051, 'C': 5173}
+  peer 2: {'A': 1885, 'B': 5142, 'C': 4705}
+  peer 3: {'A': 1954, 'B': 5151, 'C': 5090}
+  peer 4: {'A': 2157, 'B': 5127, 'C': 5283}
+  peer 5: {'A': 2144, 'B': 4942, 'C': 5143}
+Account A: DIVERGED, balances by peer [1885, 2022, 1885, 1954, 2157, 2144]
+Account B: DIVERGED, balances by peer [4952, 5051, 5142, 5151, 5127, 4942]
+Account C: DIVERGED, balances by peer [5050, 5173, 4705, 5090, 5283, 5143]
+Replicas DIVERGED: 3 of 3 accounts differ between replicas
+Measures: ordering=fifo round_seconds=1.41 delay_ms=113.3 packets=1502 packets_per_command=12.5 retransmissions=0
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('54.91.39.177', 6789, 5679), ('34.227.111.55', 6789, 5679), ('52.91.3.30', 6789, 5679), ('44.248.249.116', 6789, 5679), ('44.250.239.9', 6789, 5679), ('44.250.38.123', 6789, 5679)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Now, wait for the message logs from the communicating peers...
+Received report from peer 1
+Received report from peer 2
+Received report from peer 0
+Received report from peer 5
+Received report from peer 4
+Received report from peer 3
+Found 120 unordered message rounds
+Log 0: 120 messages, 0 missing, 0 FIFO violations
+Log 1: 120 messages, 0 missing, 0 FIFO violations
+Log 2: 120 messages, 0 missing, 0 FIFO violations
+Log 3: 120 messages, 0 missing, 0 FIFO violations
+Log 4: 120 messages, 0 missing, 0 FIFO violations
+Log 5: 120 messages, 0 missing, 0 FIFO violations
+Total: 0 missing messages and 0 FIFO violations
+Operations with different results between replicas: 4 of 120
+Example: ('TRANSFER', 'A', 'B', 105) from process 0 (message 10)
+  peer 0: saldo insuficiente
+  peer 1: ok
+  peer 2: saldo insuficiente
+  peer 3: ok
+  peer 4: ok
+  peer 5: ok
+Final state of each replica:
+  peer 0: {'A': 921, 'B': 2664, 'C': 1636}
+  peer 1: {'A': 1180, 'B': 2810, 'C': 1077}
+  peer 2: {'A': 1155, 'B': 2721, 'C': 1538}
+  peer 3: {'A': 1267, 'B': 2838, 'C': 1133}
+  peer 4: {'A': 713, 'B': 2833, 'C': 1826}
+  peer 5: {'A': 901, 'B': 2869, 'C': 1670}
+Account A: DIVERGED, balances by peer [921, 1180, 1155, 1267, 713, 901]
+Account B: DIVERGED, balances by peer [2664, 2810, 2721, 2838, 2833, 2869]
+Account C: DIVERGED, balances by peer [1636, 1077, 1538, 1133, 1826, 1670]
+Replicas DIVERGED: 3 of 3 accounts differ between replicas
+Measures: ordering=fifo round_seconds=1.49 delay_ms=120.4 packets=1503 packets_per_command=12.5 retransmissions=0
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('54.91.39.177', 6789, 5679), ('34.227.111.55', 6789, 5679), ('52.91.3.30', 6789, 5679), ('44.248.249.116', 6789, 5679), ('44.250.239.9', 6789, 5679), ('44.250.38.123', 6789, 5679)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Stopping.

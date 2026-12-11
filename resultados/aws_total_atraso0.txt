@@ -1,0 +1,117 @@
+ORDERING: total
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('54.91.39.177', 6789, 5679), ('34.227.111.55', 6789, 5679), ('52.91.3.30', 6789, 5679), ('44.248.249.116', 6789, 5679), ('44.250.239.9', 6789, 5679), ('44.250.38.123', 6789, 5679)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Now, wait for the message logs from the communicating peers...
+Received report from peer 1
+Received report from peer 2
+Received report from peer 0
+Received report from peer 5
+Received report from peer 4
+Received report from peer 3
+Found 0 unordered message rounds
+Log 0: 120 messages, 0 missing, 0 FIFO violations
+Log 1: 120 messages, 0 missing, 0 FIFO violations
+Log 2: 120 messages, 0 missing, 0 FIFO violations
+Log 3: 120 messages, 0 missing, 0 FIFO violations
+Log 4: 120 messages, 0 missing, 0 FIFO violations
+Log 5: 120 messages, 0 missing, 0 FIFO violations
+Total: 0 missing messages and 0 FIFO violations
+Operations with different results between replicas: 0 of 120
+Final state of each replica:
+  peer 0: {'A': 1301, 'B': 3590, 'C': 609}
+  peer 1: {'A': 1301, 'B': 3590, 'C': 609}
+  peer 2: {'A': 1301, 'B': 3590, 'C': 609}
+  peer 3: {'A': 1301, 'B': 3590, 'C': 609}
+  peer 4: {'A': 1301, 'B': 3590, 'C': 609}
+  peer 5: {'A': 1301, 'B': 3590, 'C': 609}
+Account A: same balance on all replicas (1301)
+Account B: same balance on all replicas (3590)
+Account C: same balance on all replicas (609)
+Replicas are consistent: all accounts have the same balance everywhere
+Deliveries out of (timestamp, sender) order: 0
+Measures: ordering=total round_seconds=1.31 delay_ms=37.3 packets=8701 packets_per_command=72.5 retransmissions=0
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('54.91.39.177', 6789, 5679), ('34.227.111.55', 6789, 5679), ('52.91.3.30', 6789, 5679), ('44.248.249.116', 6789, 5679), ('44.250.239.9', 6789, 5679), ('44.250.38.123', 6789, 5679)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Now, wait for the message logs from the communicating peers...
+Received report from peer 0
+Received report from peer 1
+Received report from peer 2
+Received report from peer 5
+Received report from peer 3
+Received report from peer 4
+Found 0 unordered message rounds
+Log 0: 120 messages, 0 missing, 0 FIFO violations
+Log 1: 120 messages, 0 missing, 0 FIFO violations
+Log 2: 120 messages, 0 missing, 0 FIFO violations
+Log 3: 120 messages, 0 missing, 0 FIFO violations
+Log 4: 120 messages, 0 missing, 0 FIFO violations
+Log 5: 120 messages, 0 missing, 0 FIFO violations
+Total: 0 missing messages and 0 FIFO violations
+Operations with different results between replicas: 0 of 120
+Final state of each replica:
+  peer 0: {'A': 1878, 'B': 18, 'C': 2028}
+  peer 1: {'A': 1878, 'B': 18, 'C': 2028}
+  peer 2: {'A': 1878, 'B': 18, 'C': 2028}
+  peer 3: {'A': 1878, 'B': 18, 'C': 2028}
+  peer 4: {'A': 1878, 'B': 18, 'C': 2028}
+  peer 5: {'A': 1878, 'B': 18, 'C': 2028}
+Account A: same balance on all replicas (1878)
+Account B: same balance on all replicas (18)
+Account C: same balance on all replicas (2028)
+Replicas are consistent: all accounts have the same balance everywhere
+Deliveries out of (timestamp, sender) order: 0
+Measures: ordering=total round_seconds=1.34 delay_ms=37.4 packets=8700 packets_per_command=72.5 retransmissions=0
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('54.91.39.177', 6789, 5679), ('34.227.111.55', 6789, 5679), ('52.91.3.30', 6789, 5679), ('44.248.249.116', 6789, 5679), ('44.250.239.9', 6789, 5679), ('44.250.38.123', 6789, 5679)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Now, wait for the message logs from the communicating peers...
+Received report from peer 1
+Received report from peer 0
+Received report from peer 2
+Received report from peer 3
+Received report from peer 5
+Received report from peer 4
+Found 0 unordered message rounds
+Log 0: 120 messages, 0 missing, 0 FIFO violations
+Log 1: 120 messages, 0 missing, 0 FIFO violations
+Log 2: 120 messages, 0 missing, 0 FIFO violations
+Log 3: 120 messages, 0 missing, 0 FIFO violations
+Log 4: 120 messages, 0 missing, 0 FIFO violations
+Log 5: 120 messages, 0 missing, 0 FIFO violations
+Total: 0 missing messages and 0 FIFO violations
+Operations with different results between replicas: 0 of 120
+Final state of each replica:
+  peer 0: {'A': 825, 'B': 4270, 'C': 2546}
+  peer 1: {'A': 825, 'B': 4270, 'C': 2546}
+  peer 2: {'A': 825, 'B': 4270, 'C': 2546}
+  peer 3: {'A': 825, 'B': 4270, 'C': 2546}
+  peer 4: {'A': 825, 'B': 4270, 'C': 2546}
+  peer 5: {'A': 825, 'B': 4270, 'C': 2546}
+Account A: same balance on all replicas (825)
+Account B: same balance on all replicas (4270)
+Account C: same balance on all replicas (2546)
+Replicas are consistent: all accounts have the same balance everywhere
+Deliveries out of (timestamp, sender) order: 0
+Measures: ordering=total round_seconds=1.27 delay_ms=35.9 packets=8691 packets_per_command=72.4 retransmissions=0
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('54.91.39.177', 6789, 5679), ('34.227.111.55', 6789, 5679), ('52.91.3.30', 6789, 5679), ('44.248.249.116', 6789, 5679), ('44.250.239.9', 6789, 5679), ('44.250.38.123', 6789, 5679)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Stopping.
