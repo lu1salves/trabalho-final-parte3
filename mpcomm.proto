@@ -40,6 +40,7 @@ message PeerList {
 message StartRequest {
   int32 peer_id = 1;
   int32 n_msgs = 2;
+  string ordering = 3;  // ORDERING do servidor ('total' ou 'fifo'); todos os peers usam esta
 }
 
 // Comando da aplicacao (base de contas). E o conteudo de cada mensagem do multicast.

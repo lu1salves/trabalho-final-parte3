@@ -43,8 +43,11 @@ startQueue = queue.Queue()
 # e responde as consultas de saldo
 class Peer(mpcomm_pb2_grpc.PeerServicer):
   def Start(self, request, context):
-    startQueue.put((request.peer_id, request.n_msgs))
-    return mpcomm_pb2.Reply(text='Peer process '+str(request.peer_id)+' started.')
+    startQueue.put((request.peer_id, request.n_msgs, request.ordering))
+    text = 'Peer process '+str(request.peer_id)+' started.'
+    if request.ordering != ORDERING:
+      text = text + ' WARNING: peer had ORDERING=' + ORDERING + ', using ' + request.ordering + ' from the server'
+    return mpcomm_pb2.Reply(text=text)
 
   # Leitura local: responde com o saldo da replica deste peer, sem falar com
   # os outros peers. Por isso peers diferentes podem dar respostas diferentes.
@@ -99,8 +102,8 @@ def getListOfPeers():
 # Function to wait for start signal from comparison server:
 def waitToStart():
   # fica bloqueado ate o servico gRPC receber uma chamada Start
-  (myself, nMsgs) = startQueue.get()
-  return (myself,nMsgs)
+  (myself, nMsgs, ordering) = startQueue.get()
+  return (myself, nMsgs, ordering)
 
 # Monta o relatorio da replica (operacoes aplicadas, saldos finais e medidas) e manda
 # ao servidor de comparacao por RPC. Devolve as operacoes: (ts, remetente, seq, comando, resultado)
@@ -149,13 +152,14 @@ if myAddr == None:
   ipAddr = get_public_ip()
 else:
   ipAddr = myAddr
+print('ORDERING: ' + ORDERING)
 ordemtotal.init(onDeliver)
 multicast.startMulticast(ipAddr, PEER_UDP_PORT, ordemtotal.onMessage)
 registerWithGroupManager(ipAddr)
 
 while 1:
   print('Waiting for signal to start...')
-  (myself, nMsgs) = waitToStart()
+  (myself, nMsgs, ordering) = waitToStart()
   print('I am up, and my ID is: ', str(myself))
 
   if nMsgs == 0:
@@ -174,7 +178,11 @@ while 1:
   bancodados.resetDatabase()
 
   PEERS = getListOfPeers()
-  ordemtotal.startRound(roundNumber, myself, PEERS)
+  # A ordem vem do servidor: se um peer tem ORDERING diferente dos outros, ele
+  # espera CLOCK de quem nao manda (ou nao manda os que esperam dele) e a rodada trava
+  if ordering != ORDERING:
+    print('WARNING: my ORDERING is ' + ORDERING + ', but the server uses ' + ordering + '. Using ' + ordering + '.')
+  ordemtotal.startRound(roundNumber, myself, PEERS, ordering)
 
   # Send handshakes. Cada READY e reenviado ate o destino confirmar.
   multicast.sendReady(roundNumber, myself, PEERS)

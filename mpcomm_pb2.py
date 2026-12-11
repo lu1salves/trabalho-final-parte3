@@ -24,7 +24,7 @@ _sym_db = _symbol_database.Default()
 
 
 
-DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(b'\n\x0cmpcomm.proto\x12\x06mpcomm\"\x07\n\x05\x45mpty\"\x15\n\x05Reply\x12\x0c\n\x04text\x18\x01 \x01(\t\">\n\x08PeerInfo\x12\x0e\n\x06ipaddr\x18\x01 \x01(\t\x12\x10\n\x08udp_port\x18\x02 \x01(\x05\x12\x10\n\x08rpc_port\x18\x03 \x01(\x05\"+\n\x08PeerList\x12\x1f\n\x05peers\x18\x01 \x03(\x0b\x32\x10.mpcomm.PeerInfo\"/\n\x0cStartRequest\x12\x0f\n\x07peer_id\x18\x01 \x01(\x05\x12\x0e\n\x06n_msgs\x18\x02 \x01(\x05\"E\n\x07\x43ommand\x12\n\n\x02op\x18\x01 \x01(\t\x12\x0f\n\x07\x61\x63\x63ount\x18\x02 \x01(\t\x12\x0e\n\x06target\x18\x03 \x01(\t\x12\r\n\x05value\x18\x04 \x01(\x03\"b\n\tOperation\x12\x0e\n\x06sender\x18\x01 \x01(\x05\x12\x0b\n\x03seq\x18\x02 \x01(\x05\x12\x1c\n\x03\x63md\x18\x03 \x01(\x0b\x32\x0f.mpcomm.Command\x12\x0e\n\x06result\x18\x04 \x01(\t\x12\n\n\x02ts\x18\x05 \x01(\x03\")\n\x07\x42\x61lance\x12\x0f\n\x07\x61\x63\x63ount\x18\x01 \x01(\t\x12\r\n\x05value\x18\x02 \x01(\x03\"\xb3\x01\n\rReplicaReport\x12\x0f\n\x07peer_id\x18\x01 \x01(\x05\x12\x1e\n\x03ops\x18\x02 \x03(\x0b\x32\x11.mpcomm.Operation\x12\x1e\n\x05state\x18\x03 \x03(\x0b\x32\x0f.mpcomm.Balance\x12\x15\n\rround_seconds\x18\x04 \x01(\x01\x12\x10\n\x08\x64\x65lay_ms\x18\x05 \x01(\x01\x12\x0f\n\x07packets\x18\x06 \x01(\x03\x12\x17\n\x0fretransmissions\x18\x07 \x01(\x03\"\x1f\n\x0cQueryRequest\x12\x0f\n\x07\x61\x63\x63ount\x18\x01 \x01(\t\"/\n\nQueryReply\x12!\n\x08\x62\x61lances\x18\x01 \x03(\x0b\x32\x0f.mpcomm.Balance2\x8a\x01\n\x0cGroupManager\x12+\n\x08Register\x12\x10.mpcomm.PeerInfo\x1a\r.mpcomm.Reply\x12\'\n\x04List\x12\r.mpcomm.Empty\x1a\x10.mpcomm.PeerList\x12$\n\x04Stop\x12\r.mpcomm.Empty\x1a\r.mpcomm.Reply2g\n\x04Peer\x12,\n\x05Start\x12\x14.mpcomm.StartRequest\x1a\r.mpcomm.Reply\x12\x31\n\x05Query\x12\x14.mpcomm.QueryRequest\x1a\x12.mpcomm.QueryReply2F\n\x10\x43omparisonServer\x12\x32\n\nSendReport\x12\x15.mpcomm.ReplicaReport\x1a\r.mpcomm.Replyb\x06proto3')
+DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(b'\n\x0cmpcomm.proto\x12\x06mpcomm\"\x07\n\x05\x45mpty\"\x15\n\x05Reply\x12\x0c\n\x04text\x18\x01 \x01(\t\">\n\x08PeerInfo\x12\x0e\n\x06ipaddr\x18\x01 \x01(\t\x12\x10\n\x08udp_port\x18\x02 \x01(\x05\x12\x10\n\x08rpc_port\x18\x03 \x01(\x05\"+\n\x08PeerList\x12\x1f\n\x05peers\x18\x01 \x03(\x0b\x32\x10.mpcomm.PeerInfo\"A\n\x0cStartRequest\x12\x0f\n\x07peer_id\x18\x01 \x01(\x05\x12\x0e\n\x06n_msgs\x18\x02 \x01(\x05\x12\x10\n\x08ordering\x18\x03 \x01(\t\"E\n\x07\x43ommand\x12\n\n\x02op\x18\x01 \x01(\t\x12\x0f\n\x07\x61\x63\x63ount\x18\x02 \x01(\t\x12\x0e\n\x06target\x18\x03 \x01(\t\x12\r\n\x05value\x18\x04 \x01(\x03\"b\n\tOperation\x12\x0e\n\x06sender\x18\x01 \x01(\x05\x12\x0b\n\x03seq\x18\x02 \x01(\x05\x12\x1c\n\x03\x63md\x18\x03 \x01(\x0b\x32\x0f.mpcomm.Command\x12\x0e\n\x06result\x18\x04 \x01(\t\x12\n\n\x02ts\x18\x05 \x01(\x03\")\n\x07\x42\x61lance\x12\x0f\n\x07\x61\x63\x63ount\x18\x01 \x01(\t\x12\r\n\x05value\x18\x02 \x01(\x03\"\xb3\x01\n\rReplicaReport\x12\x0f\n\x07peer_id\x18\x01 \x01(\x05\x12\x1e\n\x03ops\x18\x02 \x03(\x0b\x32\x11.mpcomm.Operation\x12\x1e\n\x05state\x18\x03 \x03(\x0b\x32\x0f.mpcomm.Balance\x12\x15\n\rround_seconds\x18\x04 \x01(\x01\x12\x10\n\x08\x64\x65lay_ms\x18\x05 \x01(\x01\x12\x0f\n\x07packets\x18\x06 \x01(\x03\x12\x17\n\x0fretransmissions\x18\x07 \x01(\x03\"\x1f\n\x0cQueryRequest\x12\x0f\n\x07\x61\x63\x63ount\x18\x01 \x01(\t\"/\n\nQueryReply\x12!\n\x08\x62\x61lances\x18\x01 \x03(\x0b\x32\x0f.mpcomm.Balance2\x8a\x01\n\x0cGroupManager\x12+\n\x08Register\x12\x10.mpcomm.PeerInfo\x1a\r.mpcomm.Reply\x12\'\n\x04List\x12\r.mpcomm.Empty\x1a\x10.mpcomm.PeerList\x12$\n\x04Stop\x12\r.mpcomm.Empty\x1a\r.mpcomm.Reply2g\n\x04Peer\x12,\n\x05Start\x12\x14.mpcomm.StartRequest\x1a\r.mpcomm.Reply\x12\x31\n\x05Query\x12\x14.mpcomm.QueryRequest\x1a\x12.mpcomm.QueryReply2F\n\x10\x43omparisonServer\x12\x32\n\nSendReport\x12\x15.mpcomm.ReplicaReport\x1a\r.mpcomm.Replyb\x06proto3')
 
 _globals = globals()
 _builder.BuildMessageAndEnumDescriptors(DESCRIPTOR, _globals)
@@ -40,23 +40,23 @@ if not _descriptor._USE_C_DESCRIPTORS:
   _globals['_PEERLIST']._serialized_start=120
   _globals['_PEERLIST']._serialized_end=163
   _globals['_STARTREQUEST']._serialized_start=165
-  _globals['_STARTREQUEST']._serialized_end=212
-  _globals['_COMMAND']._serialized_start=214
-  _globals['_COMMAND']._serialized_end=283
-  _globals['_OPERATION']._serialized_start=285
-  _globals['_OPERATION']._serialized_end=383
-  _globals['_BALANCE']._serialized_start=385
-  _globals['_BALANCE']._serialized_end=426
-  _globals['_REPLICAREPORT']._serialized_start=429
-  _globals['_REPLICAREPORT']._serialized_end=608
-  _globals['_QUERYREQUEST']._serialized_start=610
-  _globals['_QUERYREQUEST']._serialized_end=641
-  _globals['_QUERYREPLY']._serialized_start=643
-  _globals['_QUERYREPLY']._serialized_end=690
-  _globals['_GROUPMANAGER']._serialized_start=693
-  _globals['_GROUPMANAGER']._serialized_end=831
-  _globals['_PEER']._serialized_start=833
-  _globals['_PEER']._serialized_end=936
-  _globals['_COMPARISONSERVER']._serialized_start=938
-  _globals['_COMPARISONSERVER']._serialized_end=1008
+  _globals['_STARTREQUEST']._serialized_end=230
+  _globals['_COMMAND']._serialized_start=232
+  _globals['_COMMAND']._serialized_end=301
+  _globals['_OPERATION']._serialized_start=303
+  _globals['_OPERATION']._serialized_end=401
+  _globals['_BALANCE']._serialized_start=403
+  _globals['_BALANCE']._serialized_end=444
+  _globals['_REPLICAREPORT']._serialized_start=447
+  _globals['_REPLICAREPORT']._serialized_end=626
+  _globals['_QUERYREQUEST']._serialized_start=628
+  _globals['_QUERYREQUEST']._serialized_end=659
+  _globals['_QUERYREPLY']._serialized_start=661
+  _globals['_QUERYREPLY']._serialized_end=708
+  _globals['_GROUPMANAGER']._serialized_start=711
+  _globals['_GROUPMANAGER']._serialized_end=849
+  _globals['_PEER']._serialized_start=851
+  _globals['_PEER']._serialized_end=954
+  _globals['_COMPARISONSERVER']._serialized_start=956
+  _globals['_COMPARISONSERVER']._serialized_end=1026
 # @@protoc_insertion_point(module_scope)

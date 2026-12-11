@@ -34,10 +34,12 @@ def init(handler):
   global deliverHandler
   deliverHandler = handler
 
-# Chamada antes do READY: nenhum comando da rodada chega antes disso
-def startRound(r, myself, peerList):
-  global currentRound, myId, peers, clock, delivered
+# Chamada antes do READY: nenhum comando da rodada chega antes disso.
+# ordering vem do servidor no Start, para todos os peers usarem a mesma ordem.
+def startRound(r, myself, peerList, ordering):
+  global currentRound, myId, peers, clock, delivered, ORDERING
   with multicast.lock:
+    ORDERING = ordering
     currentRound = r
     myId = myself
     peers = peerList

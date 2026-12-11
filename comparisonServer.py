@@ -44,6 +44,7 @@ server = grpc.server(futures.ThreadPoolExecutor(max_workers=10))
 mpcomm_pb2_grpc.add_ComparisonServerServicer_to_server(ComparisonServer(), server)
 server.add_insecure_port('0.0.0.0:' + str(SERVER_PORT))
 server.start()
+print('ORDERING: ' + ORDERING)
 
 def mainLoop():
 	cont = 1
@@ -80,7 +81,8 @@ def startPeers(peerList,nMsgs):
 		# peer = (ip, porta UDP, porta do servico gRPC)
 		channel = grpc.insecure_channel(peer[0] + ':' + str(peer[2]))
 		stub = mpcomm_pb2_grpc.PeerStub(channel)
-		reply = stub.Start(mpcomm_pb2.StartRequest(peer_id=peerNumber, n_msgs=nMsgs))
+		# manda junto o ORDERING do servidor: todos os peers usam a mesma ordem na rodada
+		reply = stub.Start(mpcomm_pb2.StartRequest(peer_id=peerNumber, n_msgs=nMsgs, ordering=ORDERING))
 		print(reply.text)
 		channel.close()
 		peerNumber = peerNumber + 1
