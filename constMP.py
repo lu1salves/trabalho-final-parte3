@@ -11,9 +11,10 @@ N = int(os.environ.get('N', 6))   # Number of peers
 #   'total' - ordem total com relogios de Lamport (ordemtotal.py)
 #   'fifo'  - so a ordem por remetente, como na Parte 2
 ORDERING = os.environ.get('ORDERING', 'total')
-SERVER_ADDR ='127.0.0.1'
+# Na AWS o IP publico muda a cada sessao: basta um export em cada terminal
+SERVER_ADDR = os.environ.get('SERVER_ADDR', '127.0.0.1')
 SERVER_PORT = 5678
-GROUPMNGR_ADDR = '127.0.0.1'
+GROUPMNGR_ADDR = os.environ.get('GROUPMNGR_ADDR', '127.0.0.1')
 GROUPMNGR_TCP_PORT = 5680
 
 
