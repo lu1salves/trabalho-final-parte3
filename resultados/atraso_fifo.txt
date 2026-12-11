@@ -1,0 +1,428 @@
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('127.0.0.1', 6794, 5686), ('127.0.0.1', 6791, 5683), ('127.0.0.1', 6789, 5681), ('127.0.0.1', 6790, 5682), ('127.0.0.1', 6793, 5685), ('127.0.0.1', 6792, 5684)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Now, wait for the message logs from the communicating peers...
+Received report from peer 3
+Received report from peer 2
+Received report from peer 4
+Received report from peer 5
+Received report from peer 1
+Received report from peer 0
+Found 119 unordered message rounds
+Log 0: 120 messages, 0 missing, 0 FIFO violations
+Log 1: 120 messages, 0 missing, 0 FIFO violations
+Log 2: 120 messages, 0 missing, 0 FIFO violations
+Log 3: 120 messages, 0 missing, 0 FIFO violations
+Log 4: 120 messages, 0 missing, 0 FIFO violations
+Log 5: 120 messages, 0 missing, 0 FIFO violations
+Total: 0 missing messages and 0 FIFO violations
+Operations with different results between replicas: 8 of 120
+Example: ('WITHDRAW', 'B', 324) from process 0 (message 8)
+  peer 0: ok
+  peer 1: ok
+  peer 2: ok
+  peer 3: saldo insuficiente
+  peer 4: ok
+  peer 5: ok
+Final state of each replica:
+  peer 0: {'A': 1711, 'B': 995, 'C': 1519}
+  peer 1: {'A': 2057, 'B': 1084, 'C': 1402}
+  peer 2: {'A': 2417, 'B': 832, 'C': 1434}
+  peer 3: {'A': 2802, 'B': 1021, 'C': 1664}
+  peer 4: {'A': 2670, 'B': 1130, 'C': 890}
+  peer 5: {'A': 1995, 'B': 1176, 'C': 1774}
+Account A: DIVERGED, balances by peer [1711, 2057, 2417, 2802, 2670, 1995]
+Account B: DIVERGED, balances by peer [995, 1084, 832, 1021, 1130, 1176]
+Account C: DIVERGED, balances by peer [1519, 1402, 1434, 1664, 890, 1774]
+Replicas DIVERGED: 3 of 3 accounts differ between replicas
+Measures: ordering=fifo round_seconds=1.54 delay_ms=113.4 packets=1512 packets_per_command=12.6 retransmissions=0
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('127.0.0.1', 6794, 5686), ('127.0.0.1', 6791, 5683), ('127.0.0.1', 6789, 5681), ('127.0.0.1', 6790, 5682), ('127.0.0.1', 6793, 5685), ('127.0.0.1', 6792, 5684)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Now, wait for the message logs from the communicating peers...
+Received report from peer 0
+Received report from peer 1
+Received report from peer 3
+Received report from peer 2
+Received report from peer 5
+Received report from peer 4
+Found 120 unordered message rounds
+Log 0: 120 messages, 0 missing, 0 FIFO violations
+Log 1: 120 messages, 0 missing, 0 FIFO violations
+Log 2: 120 messages, 0 missing, 0 FIFO violations
+Log 3: 120 messages, 0 missing, 0 FIFO violations
+Log 4: 120 messages, 0 missing, 0 FIFO violations
+Log 5: 120 messages, 0 missing, 0 FIFO violations
+Total: 0 missing messages and 0 FIFO violations
+Operations with different results between replicas: 15 of 120
+Example: ('TRANSFER', 'C', 'A', 344) from process 0 (message 1)
+  peer 0: saldo insuficiente
+  peer 1: saldo insuficiente
+  peer 2: ok
+  peer 3: ok
+  peer 4: ok
+  peer 5: saldo insuficiente
+Final state of each replica:
+  peer 0: {'A': 4217, 'B': 4278, 'C': 328}
+  peer 1: {'A': 4168, 'B': 4301, 'C': 320}
+  peer 2: {'A': 4669, 'B': 4159, 'C': 220}
+  peer 3: {'A': 4798, 'B': 3976, 'C': 370}
+  peer 4: {'A': 4273, 'B': 4204, 'C': 359}
+  peer 5: {'A': 3692, 'B': 4053, 'C': 172}
+Account A: DIVERGED, balances by peer [4217, 4168, 4669, 4798, 4273, 3692]
+Account B: DIVERGED, balances by peer [4278, 4301, 4159, 3976, 4204, 4053]
+Account C: DIVERGED, balances by peer [328, 320, 220, 370, 359, 172]
+Replicas DIVERGED: 3 of 3 accounts differ between replicas
+Measures: ordering=fifo round_seconds=1.43 delay_ms=122.0 packets=1512 packets_per_command=12.6 retransmissions=0
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('127.0.0.1', 6794, 5686), ('127.0.0.1', 6791, 5683), ('127.0.0.1', 6789, 5681), ('127.0.0.1', 6790, 5682), ('127.0.0.1', 6793, 5685), ('127.0.0.1', 6792, 5684)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Now, wait for the message logs from the communicating peers...
+Received report from peer 3
+Received report from peer 5
+Received report from peer 4
+Received report from peer 1
+Received report from peer 0
+Received report from peer 2
+Found 117 unordered message rounds
+Log 0: 120 messages, 0 missing, 0 FIFO violations
+Log 1: 120 messages, 0 missing, 0 FIFO violations
+Log 2: 120 messages, 0 missing, 0 FIFO violations
+Log 3: 120 messages, 0 missing, 0 FIFO violations
+Log 4: 120 messages, 0 missing, 0 FIFO violations
+Log 5: 120 messages, 0 missing, 0 FIFO violations
+Total: 0 missing messages and 0 FIFO violations
+Operations with different results between replicas: 19 of 120
+Example: ('TRANSFER', 'C', 'B', 455) from process 0 (message 12)
+  peer 0: ok
+  peer 1: saldo insuficiente
+  peer 2: ok
+  peer 3: ok
+  peer 4: ok
+  peer 5: ok
+Final state of each replica:
+  peer 0: {'A': 5359, 'B': 978, 'C': 417}
+  peer 1: {'A': 5075, 'B': 271, 'C': 24}
+  peer 2: {'A': 5683, 'B': 171, 'C': 175}
+  peer 3: {'A': 5538, 'B': 13, 'C': 487}
+  peer 4: {'A': 4951, 'B': 293, 'C': 346}
+  peer 5: {'A': 4940, 'B': 420, 'C': 803}
+Account A: DIVERGED, balances by peer [5359, 5075, 5683, 5538, 4951, 4940]
+Account B: DIVERGED, balances by peer [978, 271, 171, 13, 293, 420]
+Account C: DIVERGED, balances by peer [417, 24, 175, 487, 346, 803]
+Replicas DIVERGED: 3 of 3 accounts differ between replicas
+Measures: ordering=fifo round_seconds=1.58 delay_ms=127.6 packets=1512 packets_per_command=12.6 retransmissions=0
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('127.0.0.1', 6794, 5686), ('127.0.0.1', 6791, 5683), ('127.0.0.1', 6789, 5681), ('127.0.0.1', 6790, 5682), ('127.0.0.1', 6793, 5685), ('127.0.0.1', 6792, 5684)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Now, wait for the message logs from the communicating peers...
+Received report from peer 4
+Received report from peer 5
+Received report from peer 2
+Received report from peer 3
+Received report from peer 0
+Received report from peer 1
+Found 120 unordered message rounds
+Log 0: 120 messages, 0 missing, 0 FIFO violations
+Log 1: 120 messages, 0 missing, 0 FIFO violations
+Log 2: 120 messages, 0 missing, 0 FIFO violations
+Log 3: 120 messages, 0 missing, 0 FIFO violations
+Log 4: 120 messages, 0 missing, 0 FIFO violations
+Log 5: 120 messages, 0 missing, 0 FIFO violations
+Total: 0 missing messages and 0 FIFO violations
+Operations with different results between replicas: 3 of 120
+Example: ('WITHDRAW', 'A', 225) from process 0 (message 12)
+  peer 0: ok
+  peer 1: saldo insuficiente
+  peer 2: ok
+  peer 3: ok
+  peer 4: ok
+  peer 5: ok
+Final state of each replica:
+  peer 0: {'A': 331, 'B': 6468, 'C': 1845}
+  peer 1: {'A': 281, 'B': 6543, 'C': 2121}
+  peer 2: {'A': 33, 'B': 6499, 'C': 2140}
+  peer 3: {'A': 431, 'B': 6510, 'C': 1683}
+  peer 4: {'A': 433, 'B': 6208, 'C': 2217}
+  peer 5: {'A': 261, 'B': 6466, 'C': 1953}
+Account A: DIVERGED, balances by peer [331, 281, 33, 431, 433, 261]
+Account B: DIVERGED, balances by peer [6468, 6543, 6499, 6510, 6208, 6466]
+Account C: DIVERGED, balances by peer [1845, 2121, 2140, 1683, 2217, 1953]
+Replicas DIVERGED: 3 of 3 accounts differ between replicas
+Measures: ordering=fifo round_seconds=1.39 delay_ms=104.6 packets=1512 packets_per_command=12.6 retransmissions=0
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('127.0.0.1', 6794, 5686), ('127.0.0.1', 6791, 5683), ('127.0.0.1', 6789, 5681), ('127.0.0.1', 6790, 5682), ('127.0.0.1', 6793, 5685), ('127.0.0.1', 6792, 5684)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Now, wait for the message logs from the communicating peers...
+Received report from peer 0
+Received report from peer 2
+Received report from peer 1
+Received report from peer 4
+Received report from peer 3
+Received report from peer 5
+Found 120 unordered message rounds
+Log 0: 120 messages, 0 missing, 0 FIFO violations
+Log 1: 120 messages, 0 missing, 0 FIFO violations
+Log 2: 120 messages, 0 missing, 0 FIFO violations
+Log 3: 120 messages, 0 missing, 0 FIFO violations
+Log 4: 120 messages, 0 missing, 0 FIFO violations
+Log 5: 120 messages, 0 missing, 0 FIFO violations
+Total: 0 missing messages and 0 FIFO violations
+Operations with different results between replicas: 12 of 120
+Example: ('TRANSFER', 'A', 'B', 181) from process 0 (message 2)
+  peer 0: ok
+  peer 1: ok
+  peer 2: saldo insuficiente
+  peer 3: ok
+  peer 4: ok
+  peer 5: ok
+Final state of each replica:
+  peer 0: {'A': 2601, 'B': 255, 'C': 1826}
+  peer 1: {'A': 3027, 'B': 740, 'C': 1263}
+  peer 2: {'A': 2447, 'B': 116, 'C': 1698}
+  peer 3: {'A': 2503, 'B': 679, 'C': 1708}
+  peer 4: {'A': 2500, 'B': 726, 'C': 1392}
+  peer 5: {'A': 2689, 'B': 242, 'C': 1791}
+Account A: DIVERGED, balances by peer [2601, 3027, 2447, 2503, 2500, 2689]
+Account B: DIVERGED, balances by peer [255, 740, 116, 679, 726, 242]
+Account C: DIVERGED, balances by peer [1826, 1263, 1698, 1708, 1392, 1791]
+Replicas DIVERGED: 3 of 3 accounts differ between replicas
+Measures: ordering=fifo round_seconds=1.40 delay_ms=115.6 packets=1512 packets_per_command=12.6 retransmissions=0
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('127.0.0.1', 6794, 5686), ('127.0.0.1', 6791, 5683), ('127.0.0.1', 6789, 5681), ('127.0.0.1', 6790, 5682), ('127.0.0.1', 6793, 5685), ('127.0.0.1', 6792, 5684)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Now, wait for the message logs from the communicating peers...
+Received report from peer 0
+Received report from peer 1
+Received report from peer 4
+Received report from peer 3
+Received report from peer 2
+Received report from peer 5
+Found 120 unordered message rounds
+Log 0: 120 messages, 0 missing, 0 FIFO violations
+Log 1: 120 messages, 0 missing, 0 FIFO violations
+Log 2: 120 messages, 0 missing, 0 FIFO violations
+Log 3: 120 messages, 0 missing, 0 FIFO violations
+Log 4: 120 messages, 0 missing, 0 FIFO violations
+Log 5: 120 messages, 0 missing, 0 FIFO violations
+Total: 0 missing messages and 0 FIFO violations
+Operations with different results between replicas: 21 of 120
+Example: ('WITHDRAW', 'A', 464) from process 0 (message 10)
+  peer 0: ok
+  peer 1: saldo insuficiente
+  peer 2: saldo insuficiente
+  peer 3: saldo insuficiente
+  peer 4: saldo insuficiente
+  peer 5: saldo insuficiente
+Final state of each replica:
+  peer 0: {'A': 920, 'B': 599, 'C': 194}
+  peer 1: {'A': 1868, 'B': 348, 'C': 364}
+  peer 2: {'A': 1929, 'B': 354, 'C': 386}
+  peer 3: {'A': 1399, 'B': 823, 'C': 671}
+  peer 4: {'A': 1389, 'B': 777, 'C': 654}
+  peer 5: {'A': 1058, 'B': 491, 'C': 133}
+Account A: DIVERGED, balances by peer [920, 1868, 1929, 1399, 1389, 1058]
+Account B: DIVERGED, balances by peer [599, 348, 354, 823, 777, 491]
+Account C: DIVERGED, balances by peer [194, 364, 386, 671, 654, 133]
+Replicas DIVERGED: 3 of 3 accounts differ between replicas
+Measures: ordering=fifo round_seconds=1.35 delay_ms=119.3 packets=1512 packets_per_command=12.6 retransmissions=0
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('127.0.0.1', 6794, 5686), ('127.0.0.1', 6791, 5683), ('127.0.0.1', 6789, 5681), ('127.0.0.1', 6790, 5682), ('127.0.0.1', 6793, 5685), ('127.0.0.1', 6792, 5684)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Now, wait for the message logs from the communicating peers...
+Received report from peer 5
+Received report from peer 4
+Received report from peer 0
+Received report from peer 3
+Received report from peer 2
+Received report from peer 1
+Found 119 unordered message rounds
+Log 0: 120 messages, 0 missing, 0 FIFO violations
+Log 1: 120 messages, 0 missing, 0 FIFO violations
+Log 2: 120 messages, 0 missing, 0 FIFO violations
+Log 3: 120 messages, 0 missing, 0 FIFO violations
+Log 4: 120 messages, 0 missing, 0 FIFO violations
+Log 5: 120 messages, 0 missing, 0 FIFO violations
+Total: 0 missing messages and 0 FIFO violations
+Operations with different results between replicas: 19 of 120
+Example: ('TRANSFER', 'B', 'A', 279) from process 0 (message 4)
+  peer 0: ok
+  peer 1: ok
+  peer 2: ok
+  peer 3: ok
+  peer 4: saldo insuficiente
+  peer 5: ok
+Final state of each replica:
+  peer 0: {'A': 4884, 'B': 291, 'C': 379}
+  peer 1: {'A': 5632, 'B': 462, 'C': 1212}
+  peer 2: {'A': 5373, 'B': 433, 'C': 329}
+  peer 3: {'A': 5498, 'B': 139, 'C': 696}
+  peer 4: {'A': 5600, 'B': 81, 'C': 692}
+  peer 5: {'A': 5279, 'B': 533, 'C': 743}
+Account A: DIVERGED, balances by peer [4884, 5632, 5373, 5498, 5600, 5279]
+Account B: DIVERGED, balances by peer [291, 462, 433, 139, 81, 533]
+Account C: DIVERGED, balances by peer [379, 1212, 329, 696, 692, 743]
+Replicas DIVERGED: 3 of 3 accounts differ between replicas
+Measures: ordering=fifo round_seconds=1.57 delay_ms=99.7 packets=1511 packets_per_command=12.6 retransmissions=0
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('127.0.0.1', 6794, 5686), ('127.0.0.1', 6791, 5683), ('127.0.0.1', 6789, 5681), ('127.0.0.1', 6790, 5682), ('127.0.0.1', 6793, 5685), ('127.0.0.1', 6792, 5684)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Now, wait for the message logs from the communicating peers...
+Received report from peer 1
+Received report from peer 3
+Received report from peer 5
+Received report from peer 4
+Received report from peer 2
+Received report from peer 0
+Found 118 unordered message rounds
+Log 0: 120 messages, 0 missing, 0 FIFO violations
+Log 1: 120 messages, 0 missing, 0 FIFO violations
+Log 2: 120 messages, 0 missing, 0 FIFO violations
+Log 3: 120 messages, 0 missing, 0 FIFO violations
+Log 4: 120 messages, 0 missing, 0 FIFO violations
+Log 5: 120 messages, 0 missing, 0 FIFO violations
+Total: 0 missing messages and 0 FIFO violations
+Operations with different results between replicas: 21 of 120
+Example: ('WITHDRAW', 'A', 372) from process 0 (message 8)
+  peer 0: ok
+  peer 1: saldo insuficiente
+  peer 2: saldo insuficiente
+  peer 3: saldo insuficiente
+  peer 4: ok
+  peer 5: saldo insuficiente
+Final state of each replica:
+  peer 0: {'A': 589, 'B': 694, 'C': 248}
+  peer 1: {'A': 578, 'B': 325, 'C': 170}
+  peer 2: {'A': 597, 'B': 792, 'C': 199}
+  peer 3: {'A': 534, 'B': 1194, 'C': 194}
+  peer 4: {'A': 642, 'B': 1341, 'C': 97}
+  peer 5: {'A': 586, 'B': 682, 'C': 357}
+Account A: DIVERGED, balances by peer [589, 578, 597, 534, 642, 586]
+Account B: DIVERGED, balances by peer [694, 325, 792, 1194, 1341, 682]
+Account C: DIVERGED, balances by peer [248, 170, 199, 194, 97, 357]
+Replicas DIVERGED: 3 of 3 accounts differ between replicas
+Measures: ordering=fifo round_seconds=1.55 delay_ms=117.9 packets=1512 packets_per_command=12.6 retransmissions=0
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('127.0.0.1', 6794, 5686), ('127.0.0.1', 6791, 5683), ('127.0.0.1', 6789, 5681), ('127.0.0.1', 6790, 5682), ('127.0.0.1', 6793, 5685), ('127.0.0.1', 6792, 5684)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Now, wait for the message logs from the communicating peers...
+Received report from peer 3
+Received report from peer 0
+Received report from peer 1
+Received report from peer 5
+Received report from peer 2
+Received report from peer 4
+Found 119 unordered message rounds
+Log 0: 120 messages, 0 missing, 0 FIFO violations
+Log 1: 120 messages, 0 missing, 0 FIFO violations
+Log 2: 120 messages, 0 missing, 0 FIFO violations
+Log 3: 120 messages, 0 missing, 0 FIFO violations
+Log 4: 120 messages, 0 missing, 0 FIFO violations
+Log 5: 120 messages, 0 missing, 0 FIFO violations
+Total: 0 missing messages and 0 FIFO violations
+Operations with different results between replicas: 25 of 120
+Example: ('TRANSFER', 'C', 'B', 406) from process 0 (message 0)
+  peer 0: ok
+  peer 1: ok
+  peer 2: ok
+  peer 3: saldo insuficiente
+  peer 4: saldo insuficiente
+  peer 5: ok
+Final state of each replica:
+  peer 0: {'A': 1081, 'B': 3296, 'C': 958}
+  peer 1: {'A': 1472, 'B': 3538, 'C': 849}
+  peer 2: {'A': 1554, 'B': 2823, 'C': 565}
+  peer 3: {'A': 1249, 'B': 2968, 'C': 926}
+  peer 4: {'A': 804, 'B': 2662, 'C': 918}
+  peer 5: {'A': 1351, 'B': 2717, 'C': 665}
+Account A: DIVERGED, balances by peer [1081, 1472, 1554, 1249, 804, 1351]
+Account B: DIVERGED, balances by peer [3296, 3538, 2823, 2968, 2662, 2717]
+Account C: DIVERGED, balances by peer [958, 849, 565, 926, 918, 665]
+Replicas DIVERGED: 3 of 3 accounts differ between replicas
+Measures: ordering=fifo round_seconds=1.37 delay_ms=124.2 packets=1512 packets_per_command=12.6 retransmissions=0
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('127.0.0.1', 6794, 5686), ('127.0.0.1', 6791, 5683), ('127.0.0.1', 6789, 5681), ('127.0.0.1', 6790, 5682), ('127.0.0.1', 6793, 5685), ('127.0.0.1', 6792, 5684)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Now, wait for the message logs from the communicating peers...
+Received report from peer 2
+Received report from peer 1
+Received report from peer 3
+Received report from peer 0
+Received report from peer 5
+Received report from peer 4
+Found 119 unordered message rounds
+Log 0: 120 messages, 0 missing, 0 FIFO violations
+Log 1: 120 messages, 0 missing, 0 FIFO violations
+Log 2: 120 messages, 0 missing, 0 FIFO violations
+Log 3: 120 messages, 0 missing, 0 FIFO violations
+Log 4: 120 messages, 0 missing, 0 FIFO violations
+Log 5: 120 messages, 0 missing, 0 FIFO violations
+Total: 0 missing messages and 0 FIFO violations
+Operations with different results between replicas: 7 of 120
+Example: ('WITHDRAW', 'C', 494) from process 0 (message 7)
+  peer 0: saldo insuficiente
+  peer 1: ok
+  peer 2: ok
+  peer 3: saldo insuficiente
+  peer 4: saldo insuficiente
+  peer 5: ok
+Final state of each replica:
+  peer 0: {'A': 4398, 'B': 2327, 'C': 2584}
+  peer 1: {'A': 3900, 'B': 2361, 'C': 2520}
+  peer 2: {'A': 4498, 'B': 2242, 'C': 2545}
+  peer 3: {'A': 4101, 'B': 2297, 'C': 2647}
+  peer 4: {'A': 4379, 'B': 2301, 'C': 2636}
+  peer 5: {'A': 3924, 'B': 1765, 'C': 3007}
+Account A: DIVERGED, balances by peer [4398, 3900, 4498, 4101, 4379, 3924]
+Account B: DIVERGED, balances by peer [2327, 2361, 2242, 2297, 2301, 1765]
+Account C: DIVERGED, balances by peer [2584, 2520, 2545, 2647, 2636, 3007]
+Replicas DIVERGED: 3 of 3 accounts differ between replicas
+Measures: ordering=fifo round_seconds=1.52 delay_ms=115.4 packets=1512 packets_per_command=12.6 retransmissions=0
+Enter the number of messages for each peer to send (0 to terminate)=> List of Peers:  [('127.0.0.1', 6794, 5686), ('127.0.0.1', 6791, 5683), ('127.0.0.1', 6789, 5681), ('127.0.0.1', 6790, 5682), ('127.0.0.1', 6793, 5685), ('127.0.0.1', 6792, 5684)]
+Peer process 0 started.
+Peer process 1 started.
+Peer process 2 started.
+Peer process 3 started.
+Peer process 4 started.
+Peer process 5 started.
+Stopping.
