@@ -169,41 +169,52 @@ class MsgHandler(threading.Thread):
         simulatedLosses = simulatedLosses + 1
         continue
 
-      msg = json.loads(msgPack)
+      # Um pacote que nao e JSON ou nao tem o formato esperado (de outro programa
+      # mandando para esta porta, por exemplo) e descartado. Sem isso a excecao
+      # matava esta thread e o peer parava de receber e de confirmar.
+      try:
+        msg = json.loads(msgPack)
 
-      if msg[0] == 'ACK':
-        # ('ACK', rodada, endereco de quem confirmou, seq)
+        if msg[0] == 'ACK':
+          # ('ACK', rodada, endereco de quem confirmou, seq)
+          with lock:
+            pending.pop((tuple(msg[2]), msg[1], msg[3]), None)
+          continue
+
+        r = msg[1]
         with lock:
-          pending.pop((tuple(msg[2]), msg[1], msg[3]), None)
-        continue
+          createRound(r)
+          if msg[0] == 'READY':
+            # ('READY', rodada, remetente)
+            seq = -1
+            if msg[2] not in readyFrom[r]:
+              readyFrom[r].add(msg[2])
+              print('--- Handshake received: ', msg[2])
+          elif msg[0] == 'DATA':
+            # ('DATA', rodada, remetente, seq, conteudo)
+            sender = msg[2]
+            seq = msg[3]
+            content = msg[4]
+            if sender not in nextSeq[r]:
+              nextSeq[r][sender] = 0
+              holdBack[r][sender] = {}
+            if seq == nextSeq[r][sender]:
+              # e a proxima esperada: entrega, e depois as seguintes que ja estavam guardadas
+              deliver(r, sender, seq, content)
+              while nextSeq[r][sender] in holdBack[r][sender]:
+                s = nextSeq[r][sender]
+                deliver(r, sender, s, holdBack[r][sender].pop(s))
+            elif seq > nextSeq[r][sender]:
+              # chegou antes de uma anterior (que se perdeu ou atrasou): guarda
+              holdBack[r][sender][seq] = content
+            # se seq < nextSeq, e uma duplicada: so confirma
+          else:
+            # tipo desconhecido: nao e deste protocolo, nao confirma
+            continue
 
-      r = msg[1]
-      with lock:
-        createRound(r)
-        if msg[0] == 'READY':
-          # ('READY', rodada, remetente)
-          seq = -1
-          if msg[2] not in readyFrom[r]:
-            readyFrom[r].add(msg[2])
-            print('--- Handshake received: ', msg[2])
-        elif msg[0] == 'DATA':
-          # ('DATA', rodada, remetente, seq, conteudo)
-          sender = msg[2]
-          seq = msg[3]
-          content = msg[4]
-          if sender not in nextSeq[r]:
-            nextSeq[r][sender] = 0
-            holdBack[r][sender] = {}
-          if seq == nextSeq[r][sender]:
-            # e a proxima esperada: entrega, e depois as seguintes que ja estavam guardadas
-            deliver(r, sender, seq, content)
-            while nextSeq[r][sender] in holdBack[r][sender]:
-              s = nextSeq[r][sender]
-              deliver(r, sender, s, holdBack[r][sender].pop(s))
-          elif seq > nextSeq[r][sender]:
-            # chegou antes de uma anterior (que se perdeu ou atrasou): guarda
-            holdBack[r][sender][seq] = content
-          # se seq < nextSeq, e uma duplicada: so confirma
+      except (ValueError, TypeError, IndexError, KeyError) as e:
+        print('Discarded malformed packet from ' + str(addr) + ': ' + repr(e))
+        continue
 
       # Confirma sempre, mesmo uma duplicada: o ACK anterior pode ter se perdido
       ack = ('ACK', r, myUdpAddr, seq)
